@@ -151,13 +151,29 @@ La base de datos se cifra con SQLCipher fuera de desarrollo. El modo `RAKO_MODE=
 
 **El flujo de voz utiliza servicios externos:** STT recibe audio para transcribir; el LLM recibe la consulta, fragmentos RAG y contexto limitado; TTS recibe texto para sintetizar. La memoria sensible y los historiales completos permanecen locales. [Reglas detalladas por proveedor](CLAUDE.md#41-privacidad).
 
+## Validación y reconocimiento
+
+<p align="center">
+  <img src="docs/assets/rako-prototype.jpg" alt="El prototipo de Rako impreso en 3D sobre un escritorio, con dos ojos redondos en su pantalla" height="420">
+  <img src="docs/assets/rako-inside.jpg" alt="Cuatro fotos del interior del prototipo: la pantalla en su soporte, la Raspberry Pi con su cableado y la carcasa cerrada" height="420">
+</p>
+
+El equipo presentó la validación del prototipo en su examen final, el 9 de julio de 2026:
+
+- 10 de 12 personas confirmaron que evitar lo pendiente es un problema real y urgente.
+- 11 de 12 dijeron que lo distinto de Rako es su presencia física, no la IA.
+- Los 4 expertos consultados consideraron manejables los riesgos, sin lectura clínica.
+- "Asistente emocional" se confundía con terapia. Desde entonces Rako se presenta como un acompañante de enfoque académico.
+
+El Grupo Mapaches ganó el **Fondo + Tec 2026** de dLab / iCubo UDD para seguir construyéndolo.
+
 ## Equipo y créditos
 
 Proyecto académico del **Grupo Mapaches**, dLab / iCubo UDD, 2026-1.
 
 Raimundo Aravena · Yung Chung · Martina Cumsille · Isabel Marín · Tomás Urrutia. Tutor: Juan de Dios Carvajal.
 
-Las imágenes se extrajeron del examen final del equipo, presentado el 9 de julio de 2026. [Procedencia y páginas originales](docs/assets/README.md).
+Las imágenes del producto se extrajeron del examen final del equipo, presentado el 9 de julio de 2026; las dos fotos del prototipo son del equipo. [Procedencia y páginas originales](docs/assets/README.md).
 
 ## Licencia
 

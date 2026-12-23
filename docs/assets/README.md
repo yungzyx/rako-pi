@@ -12,6 +12,8 @@ Fuente: **Examen Final - Grupo Mapaches.pdf**, presentación académica del equi
 | [rako-app.jpg](rako-app.jpg) | 17 | Recorte de cuatro pantallas de la experiencia móvil | 1601 × 761 |
 | [rako-exploded.jpg](rako-exploded.jpg) | 24 | Recorte del despiece ilustrativo con sus etiquetas | 1601 × 687 |
 
-Se renderizaron directamente desde el PDF a JPEG con calidad 88. Los cinco archivos suman menos de 600 KiB. Se conserva el texto de las capturas; el contenido de las diapositivas no se usa como especificación técnica del software.
+Aparte del PDF, hay dos fotos del prototipo real tomadas por el equipo: [rako-prototype.jpg](rako-prototype.jpg), el prototipo impreso, y [rako-inside.jpg](rako-inside.jpg), cuatro vistas de su interior.
+
+Las imágenes del PDF se renderizaron directamente desde el PDF a JPEG con calidad 88. Esos cinco archivos suman menos de 600 KiB. Se conserva el texto de las capturas; el contenido de las diapositivas no se usa como especificación técnica del software.
 
 No se añadieron imágenes generadas ni material de bancos de imágenes. Se conserva la atribución del equipo y de la institución visible en la portada. Estas imágenes y las marcas de terceros quedan fuera de la licencia MIT del código y la documentación. No se concede aquí una licencia de redistribución para estos recursos visuales.
